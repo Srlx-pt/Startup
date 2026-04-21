@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Card */
+.form-card {
+  background: #fff;
+  padding: 30px;
+  width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #667eea;
+  outline: none;
+}
+
+/* Radio */
+.radio-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.radio-container label {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.radio-container label:last-child {
+  margin-right: 0;
+}
+
+.radio-container input {
+  display: none;
+}
+
+.radio-container .active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #5a67d8;
+}
+
+/* Message */
+.message {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 500;
+}
