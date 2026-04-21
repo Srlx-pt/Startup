@@ -10,7 +10,7 @@ function Register() {
     college: "",
     student_class: "",
     semester: "",
-    type: "", // internship or project
+    type: "", // 
     password: "",
     confirmPassword: ""
   });
@@ -27,7 +27,6 @@ function Register() {
   const handleSubmit = async (e: any) => {
     e.preventDefault();
 
-    // 🔐 Password validation
     if (formData.password !== formData.confirmPassword) {
       setMessage("❌ Passwords do not match");
       return;
